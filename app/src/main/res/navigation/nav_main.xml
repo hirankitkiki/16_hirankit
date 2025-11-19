@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+             xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_main"
+    app:startDestination="@id/accountFragment">
+
+
+    <fragment
+        android:id="@+id/accountFragment"
+        android:name="com.hirankit.pscmenu.fragments.AccountFragment"
+        android:label="หน้าบัญชี"
+        tools:layout="@layout/fragment_about" />
+    <fragment
+        android:id="@+id/aboutFragment"
+        android:name="com.hirankit.pscmenu.fragments.AboutFragment"
+        android:label="หน้าเกี่ยวกับเรา"
+        tools:layout="@layout/fragment_account" />
+    <fragment
+        android:id="@+id/addProductFragment"
+        android:name="com.hirankit.pscmenu.fragments.AddProductFragment"
+        android:label="หน้าเพิ่มสินค้า"
+        tools:layout="@layout/fragment_add_product" />
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.hirankit.pscmenu.fragments.HomeFragment"
+        android:label="หน้าหลัก"
+        tools:layout="@layout/fragment_home" />
+    <fragment
+        android:id="@+id/notificationFragment"
+        android:name="com.hirankit.pscmenu.fragments.NotificationFragment"
+        android:label="การเเจ้งเตือน"
+        tools:layout="@layout/fragment_notification" />
+    <fragment
+        android:id="@+id/productFragment"
+        android:name="com.hirankit.pscmenu.fragments.ProductFragment"
+        android:label="หน้าสินค้า"
+        tools:layout="@layout/fragment_prodcut" />
+    <fragment
+        android:id="@+id/serviceFragment"
+        android:name="com.hirankit.pscmenu.fragments.ServiceFragment"
+        android:label="หน้าบริการ"
+        tools:layout="@layout/fragment_service" />
+    <fragment
+        android:id="@+id/settingFragment"
+        android:name="com.hirankit.pscmenu.fragments.SettingFragment"
+        android:label="การตั้งค่า"
+        tools:layout="@layout/fragment_setting" />
+</navigation>
